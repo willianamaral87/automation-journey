@@ -9,6 +9,6 @@
         "GigabitEthernet1/0/2",
         "GigabitEthernet1/0/3"
     ],
-    "vlans": [10, 20, 30, 99],
+    "vlans": [10, 20, 30, 99, 100],
     "status": "online"
 }

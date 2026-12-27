@@ -1,0 +1,21 @@
+Git & GitHub — Quick Notes
+
+Git is a version control system. GitHub is a remote repository hosting service.
+
+When you create a repository on GitHub and connect it locally, Git assigns the alias "origin"
+to the remote URL. This means "origin" is just a shortcut for the GitHub repository URL.
+You can verify it with: git remote -v
+
+The "main" branch is the recommended default branch name (replacing the old "master").
+To rename your current branch to main: git branch -M main
+
+To push your local branch to GitHub for the first time:
+git push -u origin main
+
+Breaking it down:
+  origin  → alias for the GitHub repository URL
+  main    → the branch you are pushing
+  -u      → sets origin/main as the default, so future pushes only need: git push
+
+Flow:
+  local/main  →  git push  →  origin/main (GitHub)

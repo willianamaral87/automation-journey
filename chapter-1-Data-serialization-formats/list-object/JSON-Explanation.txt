@@ -1,0 +1,35 @@
+###########################################################################
+################### Notes — devices-list-object.json ######################
+###########################################################################
+
+The file contains 1 JSON array (list in Python).
+Inside the array, there are 4 JSON objects (dict in Python).
+
+Structure:
+[ ]        → array/list   → holds the 4 devices
+  { }      → object/dict  → one device (SW-CORE-01)
+  { }      → object/dict  → one device (SW-ACCESS-01)
+  { }      → object/dict  → one device (RTR-EDGE-01)
+  { }      → object/dict  → one device (FW-EDGE-01)
+
+Each object has these keys:
+  hostname    → string   → "SW-CORE-01"
+  ip_address  → string   → "192.168.1.1"
+  type        → string   → "switch" / "router" / "firewall"
+  model       → string   → "Cisco Catalyst 9300"
+  location    → string   → "Data Center - Rack A1"
+  interfaces  → array    → list of interface names (strings)
+  vlans       → array    → list of VLAN IDs (integers), can be empty []
+  status      → string   → "online" / "offline"
+
+Notes:
+  - interfaces and vlans are nested arrays inside each object
+  - vlans: [] means no VLANs assigned (router and firewall)
+  - json.load() converts the file → Python list of dicts
+
+Access in Python:
+  devices[0]["hostname"]        → "SW-CORE-01"      (first device)
+  devices[1]["hostname"]        → "SW-ACCESS-01"     (second device)
+  devices[0]["interfaces"][0]   → "GigabitEthernet1/0/1"
+  devices[0]["vlans"]           → [10, 20, 30, 99]
+  len(devices)                  → 4
