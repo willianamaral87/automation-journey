@@ -1,0 +1,25 @@
+[
+    {
+        "interface_name": "GigabitEthernet1/1",
+        "ip_address" : "198.51.100.1",
+        "subnet_mask": "255.255.255.252",
+        "description" : "Internet"
+
+    },
+    {
+        "interface_name" : "GigabitEthernet2/0",
+        "ip_address" :	"10.1.0.65",
+        "subnet_mask" :	"255.255.255.192",
+        "description" :	"LAN"
+    },
+    {
+        "interface_name": "Tunnel0",
+        "ip_address": "192.168.90.226",
+        "subnet_mask": "255.255.255.248",
+        "description": "VPN"
+    }
+]
+
+
+
+

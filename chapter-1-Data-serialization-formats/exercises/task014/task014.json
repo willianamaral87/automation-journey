@@ -1,0 +1,32 @@
+{
+    "vlans": [
+        {
+            "id": 20,
+            "name": "Laptops"
+        },
+        {
+            "id": 100,
+            "name": "CCTV"
+        },
+        {
+            "id": 130,
+            "name": "Printers"
+        }
+    ],
+    "ospf": {
+        "areas":[
+            {
+                "area": 0,
+                "network": "172.16.0.0",
+                "wildcard_mask"	: "0.0.0.255"
+            },
+            {
+                "area": 51,
+                "network": "10.51.0.0",
+                "wildcard_mask": "0.0.255.255"
+            }
+
+        ]
+
+    }
+}
