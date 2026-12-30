@@ -1,0 +1,9 @@
+- hostname: Border-Router-1
+  ip_address: 172.16.0.1
+  motd: "##############\nYou have entered an automated network.\nManual configuration is prohibited!\n##############"
+- hostname: Border-Router-2
+  ip_address: 172.16.0.2
+  motd: "You are currently logged in to the \"standby\" device.\nAll commands will be reported and autited."
+- hostname: Border-Router-3
+  ip_address: 172.16.0.3
+  motd: Welcome to the test network. Feel free to make any modifications you like.
